@@ -1,1 +1,1 @@
-Welcome to the instagram_clone wiki!
+Instagram_clone Design Documents
