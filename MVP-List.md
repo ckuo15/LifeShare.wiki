@@ -4,7 +4,7 @@ LifeShare, an Instagram clone, is a social media application that allows users t
 
 ### 2. Create new account, login, demo login
 
-### 3. Posts
+### 3. Posts/Upload images
 
 ### 4. Likes
 
