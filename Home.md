@@ -1,1 +1,1 @@
-Instagram_clone Design Documents
+LifeShare Design Documents
