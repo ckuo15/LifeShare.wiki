@@ -26,6 +26,6 @@ LifeShare, an Instagram clone, is a social media application that allows users t
 
 ### 8. Production README 
 
-- Bonus: direct messages
-     * Users who are logged in will be able to send direct messages to other users 
+### 9. Bonus: direct messages
+        * Users who are logged in will be able to send direct messages to other users 
       
