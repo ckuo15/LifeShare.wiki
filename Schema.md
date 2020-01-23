@@ -9,3 +9,34 @@
 | session_token   | string  | not null, indexed, unique |
 | created_at      | datetime| not null |
 | updated_at      | datetime| not null |
+
+# posts
+
+| Column Name     | Data Type          | Details  |
+| ------------- |:-------------:| -----:|
+| id            | integer | not null, primary key |
+| body          | string  | not null|
+| author_id     | integer  | not null, indexed, unique |
+| created_at    | datetime| not null |
+| updated_at    | datetime| not null |
+
+
+# likes
+
+| Column Name     | Data Type          | Details  |
+| ------------- |:-------------:| -----:|
+| id             | integer | not null, primary key |
+| user_id        | integer | not null, indexed, unique|
+| post_id        | integer | not null, indexed, unique |
+| created_at     | datetime| not null |
+| updated_at     | datetime| not null |
+
+# comments
+
+| Column Name     | Data Type          | Details  |
+| ------------- |:-------------:| -----:|
+| id             | integer | not null, primary key |
+| user_id        | integer | not null, indexed, unique|
+| post_id        | integer | not null, indexed, unique |
+| created_at     | datetime| not null |
+| updated_at     | datetime| not null |
