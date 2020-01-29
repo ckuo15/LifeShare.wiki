@@ -17,6 +17,8 @@
 | ------------- |:-------------:| -----:|
 | id            | integer | not null, primary key |
 | body          | string  | not null|
+| liker_id      | integer  | not null|
+| comment_id    | integer  | not null|
 | author_id     | integer  | not null, indexed, unique |
 | created_at    | datetime| not null |
 | updated_at    | datetime| not null |
