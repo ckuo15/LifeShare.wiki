@@ -39,6 +39,7 @@
 | Column Name     | Data Type          | Details  |
 | ------------- |:-------------:| -----:|
 | id             | integer | not null, primary key |
+| body           | string | not null |
 | user_id        | integer | not null, indexed, unique|
 | post_id        | integer | not null, indexed, unique |
 | created_at     | datetime| not null |
