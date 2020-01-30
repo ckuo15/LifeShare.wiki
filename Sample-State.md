@@ -9,6 +9,8 @@
         body: "Eli and I at the beach!",
         image_url: "354.jpg",
         authorId: 11,
+        commentId: [3],
+        likerId: [12]
       },
       2: {
         id: 2,
@@ -35,20 +37,10 @@
         authoredPostIds: [1, 6,8],
       }
     },
-    postLikes: {
-     10: {
-        likerId: 11,
-        postId: 1,
-      },
-      11: {
-        likerId: 25,
-        postId: 1,
-      },
-      12: {
-        likerId: 25,
-        postId: 3,
-      },
-    }
+  },
+  comments: {
+    body: "nice!",
+    post_id: 4
   },
   ui: {
     loading: true/false
