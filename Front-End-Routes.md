@@ -9,13 +9,9 @@
 
 **Routes:**
 
-* `/`       - Splash  
+* `/`       - Splash, PostIndex with PostIndexItem  
 * `/login`  - SessionForm
 * `/signup` - SessionForm
-* `/feed` 
-    * `PostIndex`
-       * `PostIndexItem`
-
 * `/users/:userId`
     * `ProfileComponent`
     * `PostIndex`
